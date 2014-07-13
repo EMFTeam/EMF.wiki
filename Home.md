@@ -20,7 +20,7 @@
 * **Challenging.** Compared to vanilla, EMF shall be no walk in the park. EMF seeks to provide a more challenging and rewarding campaign.
 * **Quality.** EMF should always be crash-free and enjoy a very low defect rate upon every release, any such defects of which shall always be amended rapidly. While it necessarily will employ advanced features that require more computation and memory than vanilla, high performance shall always be a major priority.
 
-### Mechanics
+### Features
 
 * *DynLevy*, a levy-raising efficiency curve dynamically-scaled downward with increasing realm size. For all rulers, it takes effect immediately upon changes to a [sub]realm's size with low performance overhead. It's a strong balancing force against "snowballing;" it greatly increases the challenge of major conquest; smaller realms are a greater threat to larger realms-- especially when allied; and vassals are a greater threat to their lieges.
 
