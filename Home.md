@@ -18,7 +18,7 @@
 * **Plausibility.** While historical accuracy may be a goal for game starting conditions, it is plausibility that is even more important as a game design principle of EMF. With everything EMF adds to the gameplay experience, it will promote highly plausible outcomes.
 * **Strategy.** EMF seeks to maximize the number of feasible, *plausible*, and effective strategies that the user may employ under different circumstances throughout a campaign.
 * **Challenging.** Compared to vanilla, EMF shall be no walk in the park. EMF seeks to provide a more challenging and rewarding campaign.
-* **Quality.** EMF should always be crash-free and enjoy a very low defect rate upon release, any such defects of which shall always be amended rapidly. While it necessarily will employ advanced features that require more computation and memory than vanilla, high performance shall always be a major priority.
+* **Quality.** EMF should always be crash-free and enjoy a very low defect rate upon every release, any such defects of which shall always be amended rapidly. While it necessarily will employ advanced features that require more computation and memory than vanilla, high performance shall always be a major priority.
 
 ### Mechanics
 
