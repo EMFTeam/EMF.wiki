@@ -14,7 +14,7 @@
 ### Distinguishing Gameplay Principles
 
 * **Coherency.** The user's gameplay experience-- particularly their interaction with other rulers-- should, as much as possible, accurately reflect current circumstances, relationship history, and past outcomes/actions.
-* **Flavor.** Users are tired of the same old events and behavior, repeated over and over again. Repetition is toxic to EMF. Game behavior should exhibit a high degree of flavor that is not only *coherent* but also varied. Ideally, EMF will deliver upon the ideal of never playing the same game twice.
+* **Flavor.** Users are tired of the same old events and behavior, repeated over and over again. Repetition is toxic to EMF. Game behavior should exhibit a high degree of flavor that is not only *coherent* but also varied. EMF subscribes to the ideal of never playing the same game twice.
 * **Plausibility.** While historical accuracy may be a goal for game starting conditions, it is plausibility that is even more important as a game design principle of EMF. With everything EMF adds to the gameplay experience, it will promote highly plausible outcomes.
 * **Strategy.** EMF seeks to maximize the number of feasible, *plausible*, and effective strategies that the user may employ under different circumstances throughout a campaign.
 * **Challenge.** Compared to vanilla, EMF shall be no walk in the park. EMF seeks to provide a more challenging and rewarding campaign.
