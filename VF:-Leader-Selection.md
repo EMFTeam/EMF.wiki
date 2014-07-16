@@ -8,9 +8,13 @@ Leadership is meritocratically-elected.  Each VF member in attendance is conside
 
 ### Scoring
 
-All candidates receive *base* and *voting* scores during the leadership selection process.  The base score only depends upon properties of the member (e.g., their subrealm size, incumbency, etc.). The voting score depends upon contributions from all other members, which are each weighted by those members' own base scores.
+All candidates receive *base* and *voting* scores during the leadership selection process.
 
-The candidates with the highest base scores are nominated for voting. The member with the highest voting score will become the next leader.
+The *base score* depends upon properties of the member (e.g., their subrealm size, leadership incumbency, etc.), although some of those properties may depend upon certain properties of "relativistic merit" in the context of other members' perspectives. These relativistic base score components especially account for past performance as a leader but also account for such things as basic alignment of principles and critical relationships such as promised support or open hostility. Details about the base score's calculation will be published when they become more concrete.
+
+The *voting score* is a total which depends upon contributions from all other members, _each of which are weighted by those members' own base scores_. AI reasoning regarding the voting score of any given candidate will share some logic with the portion of base score influenced by relativistic merit. However, _all_ of its focus is upon the question, "How much do I want this other character to lead the VF, amongst the available nominees?" Thus, voting score isn't [directly] dependent upon such candidate properties as realm power or tier.
+
+The top 3 candidates, ranked by highest base score, are automatically nominated for voting. The nominee with the highest voting score will become the next leader.
 
 #### Normalized base scores.
 
