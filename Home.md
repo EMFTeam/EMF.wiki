@@ -2,9 +2,7 @@
 
 *This wiki is by no means representative of EMF's functionality; we sometimes scribble notes here, and that is all.*
 
-## Content
-
-### Distinguishing Gameplay Principles
+## Design & Development Principles
 
 * **Coherency.** The user's gameplay experience-- particularly their interaction with other rulers-- should, as much as possible, accurately reflect current circumstances, relationship history, and past outcomes/actions.
 * **Flavor.** Users are tired of the same old events and behavior, repeated over and over again. Repetition is toxic to EMF. Game behavior should exhibit a high degree of flavor that is not only *coherent* but also varied. EMF subscribes to the ideal of never playing the same game twice.
