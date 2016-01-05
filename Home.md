@@ -1,6 +1,6 @@
 # EMF Developer Wiki
 
-*This wiki is by no means representative of EMF's functionality; we sometimes scribble notes here, and that is all. Again, this is **not** intended to be anything but a collaborative tool for the team. Seek end-user information elsewhere.*
+*This wiki is by no means representative of EMF's functionality; we sometimes scribble notes here, and that is all. Again, this is NOT intended to be anything but a collaborative tool for the team. Seek end-user information elsewhere.*
 
 ## Design & Development Principles
 
