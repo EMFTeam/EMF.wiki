@@ -5,6 +5,10 @@ Event chain story components (shuffle as needed)
     - Record result of previous Event if applicable
     - Reset setting for next scene
 - Event (any number of events)
+    - Level of interaction
+        - Specify characters
+            - Specify setting
+    
     - Player - player interaction (1 - 2 events)
         - Introspection 
         - Personal observation of surroundings
