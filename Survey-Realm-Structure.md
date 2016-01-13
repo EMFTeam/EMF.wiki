@@ -7,7 +7,7 @@ Event chain story components (shuffle as needed)
 - Event (any number of events)
     - Level of interaction
         - Specify characters
-            - Specify setting
+            - Specify setting/subject
     
     - Player - player interaction (1 - 2 events)
         - Introspection 
