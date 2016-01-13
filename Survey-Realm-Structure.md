@@ -1,6 +1,6 @@
 #Survey Realm Stories™
 
-#Event chain story components (shuffle as needed)
+Event chain story components (shuffle as needed)
 - Departure (1 event)
     - Record result of previous Event if applicable
     - Reset setting for next scene
